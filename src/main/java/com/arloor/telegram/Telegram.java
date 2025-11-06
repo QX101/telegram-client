@@ -31,6 +31,7 @@ public class Telegram {
             System.loadLibrary("tdjni");
         } catch (UnsatisfiedLinkError e) {
             e.printStackTrace();
+            throw e;
         }
     }
 
